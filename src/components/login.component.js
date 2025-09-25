@@ -13,7 +13,7 @@ export default class Login extends Component {
     e.preventDefault();
     const {email, password} = this.state;
     console.log(email, password);
-    fetch("https://backend-mhs.vercel.app/login",{
+    fetch("http://localhost:7070/login",{
       method:"POST",
       crossDomain: true,
       headers:{

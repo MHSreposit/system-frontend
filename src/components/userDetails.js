@@ -9,7 +9,7 @@ export default class UserDetails extends Component{
     }
 
   componentDidMount() {
-    fetch("https://backend-mhs.vercel.app/userData", {
+    fetch("http://localhost:7070/userData", {
       method: "POST",
       crossDomain: true,
       headers: {

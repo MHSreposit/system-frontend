@@ -22,7 +22,7 @@ export default function AdminHome({ userData }) {
 
   //fetching all user
   const getAllUser = () => {
-    fetch("https://backend-mhs.vercel.app/users", {
+    fetch("http://localhost:7070/users", {
       method: "GET",
     })
       .then((res) => res.json())

@@ -16,7 +16,7 @@ export default class SignUp extends Component {
         e.preventDefault();
         const {fname, lname, email, password} = this.state;
         console.log(fname, lname, email, password);
-        fetch("https://backend-mhs.vercel.app/register",{
+        fetch("http://localhost:7070/register",{
           method:"POST",
           crossDomain: true,
           headers:{
